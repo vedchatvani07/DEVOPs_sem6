@@ -1,1 +1,0 @@
-# DEVOPs_sem6
